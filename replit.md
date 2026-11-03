@@ -1,3 +1,16 @@
+# Rules for every change
+
+1. This is a static website for Consultant Pharmacists of America (consultantpharmacistsofamerica.com). There is one design only. Do not recreate any retired design.
+2. The site is hosted on GitHub Pages from this repo, and a GitHub Action builds it. Do not use Replit's Publish or Deploy. When a change is approved, commit and push to the main branch on GitHub and tell me when it is pushed.
+3. The base path comes from the GitHub workflow. Do not hard code it, change the Vite base setting, or add a CNAME file. Use the existing base URL setting for every image and link, so the site works both at the preview address and at the real domain.
+4. Never write "Inc." after the company name. The company name is "Consultant Pharmacists of America".
+5. Keep the font (Palatino), the red page headers and the existing colors. Do not redesign anything unless I ask.
+6. No dashes as sentence connectors in any copy. Use commas or two sentences.
+7. Prices, buy links and the Formspree endpoint live in one place each (`src/site/config.ts`). Change them there only, never in several files. Do not put secrets or passwords in any file.
+8. Before any change, say in one sentence what you will change and in which file. After it, show me the preview at phone width and at desktop width, and wait for my OK before pushing.
+9. Never delete pages, products or files without asking me first.
+10. If a request is large (a new page, a redesign, a new product), stop and tell me to email Joey at joey@spoonerlabs.com before starting.
+
 # Consultant Pharmacists of America
 
 A clinical reference website with book and primer purchases, sample downloads, webinars, a CV and an inquiry form.
@@ -40,7 +53,7 @@ Prominently offer the free electrolyte self-assessment, keep the full webinar li
 
 The canonical pages are `/`, `/webinars/`, `/contact/` and `/cv/`. Keep `/join/` unlisted. The Terms of Sale remain at `/terms/` with their footer and purchase links, but are excluded from the sitemap. Preserve redirects for earlier shared addresses.
 
-The supplied Terms of Sale require review before sales launch. Keep the bracketed refund text until the client decides the policy.
+The Terms of Sale refund wording is the 14 day case by case wording the client chose. Keep it as written unless the owner asks for a change.
 
 ## User preferences
 
