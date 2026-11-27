@@ -20,19 +20,16 @@ export const siteConfig = {
     book: {
       name: 'Clinical Guide to Parenteral Micronutrition, Enhanced Third Edition (PDF)',
       price: '$12.99',
-      // PLACEHOLDER Gumroad URL: replace before launch.
-      url: 'https://gumroad.com/l/PLACEHOLDER-book-pdf',
+      url: 'https://pharmacistconnect5.gumroad.com/l/clinical-guide-enhanced-third-edition',
     },
     traceVitamin: {
       name: 'Trace Element/Vitamin Q&A Primer',
       price: '$5.99',
-      // Product is unpublished; Gumroad will show "not available" until Tom publishes it.
       url: 'https://pharmacistconnect5.gumroad.com/l/trace-element-vitamin-primer',
     },
     electrolyte: {
       name: 'Electrolyte Q&A Primer',
       price: 'Free',
-      // Product is unpublished; Gumroad will show "not available" until Tom publishes it.
       url: 'https://pharmacistconnect5.gumroad.com/l/electrolyte-primer',
     },
   },

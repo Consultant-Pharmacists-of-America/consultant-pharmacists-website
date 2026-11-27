@@ -53,7 +53,7 @@ Prominently offer the free electrolyte self-assessment, keep the full webinar li
 
 The canonical pages are `/`, `/webinars/`, `/contact/` and `/cv/`. Keep `/join/` unlisted. The Terms of Sale remain at `/terms/` with their footer and purchase links, but are excluded from the sitemap. Preserve redirects for earlier shared addresses.
 
-The Terms of Sale refund wording is the 14 day case by case wording the client chose. Keep it as written unless the owner asks for a change.
+The Terms of Sale refund wording is "cannot be returned, damaged files fixed", with no warranty or guarantee language. Keep it as written unless the owner asks for a change.
 
 ## User preferences
 
